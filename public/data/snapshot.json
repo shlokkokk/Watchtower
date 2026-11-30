@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T19:46:48.961Z",
+  "timestamp": "2026-11-30T01:44:42.802Z",
   "username": "shlokkokk",
   "summary": {
     "totalRepos": 41,
@@ -9,10 +9,10 @@
     "totalViews14d": 72,
     "totalClones14d": 1924,
     "followerCount": 24,
-    "portfolioHealthAvg": 36,
+    "portfolioHealthAvg": 35,
     "velocityLeader": {
-      "name": "SwipeClean",
-      "velocity": 1
+      "name": "Watchtower",
+      "velocity": 0
     },
     "topReferrerOverall": {
       "name": "Google",
@@ -118,110 +118,6 @@
   ],
   "repos": [
     {
-      "id": 1334031924,
-      "name": "claude-pinger",
-      "full_name": "shlokkokk/claude-pinger",
-      "html_url": "https://github.com/shlokkokk/claude-pinger",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "watchers_count": 0,
-      "open_issues_count": 0,
-      "pushed_at": "2026-11-29T16:57:25Z",
-      "updated_at": "2026-11-03T16:18:41Z",
-      "created_at": "2026-08-14T09:49:24Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": true,
-      "readmeLastUpdated": "2026-10-12",
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 11,
-      "uniqueVisitors14d": 3,
-      "trafficClones14d": 10,
-      "viewTrend": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [
-        {
-          "referrer": "Google",
-          "count": 3,
-          "uniques": 1
-        },
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/claude-pinger",
-          "title": "Overview",
-          "count": 7,
-          "uniques": 3
-        },
-        {
-          "path": "/shlokkokk/claude-pinger/blob/main/scripts/register-discord-commands.js",
-          "title": "/blob/main/scripts/register-discord-commands.js",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/claude-pinger/blob/main/src/index.js",
-          "title": "/blob/main/src/index.js",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/claude-pinger/tree/main/scripts",
-          "title": "/tree/main/scripts",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/claude-pinger/tree/main/src",
-          "title": "/tree/main/src",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
       "id": 1306769567,
       "name": "Watchtower",
       "full_name": "shlokkokk/Watchtower",
@@ -232,7 +128,7 @@
       "forks_count": 0,
       "watchers_count": 1,
       "open_issues_count": 0,
-      "pushed_at": "2026-11-29T11:18:59Z",
+      "pushed_at": "2026-11-29T19:46:51Z",
       "updated_at": "2026-11-12T13:03:00Z",
       "created_at": "2026-07-20T15:49:54Z",
       "starVelocity24h": 0,
@@ -294,6 +190,110 @@
           "comments": 0
         }
       ]
+    },
+    {
+      "id": 1334031924,
+      "name": "claude-pinger",
+      "full_name": "shlokkokk/claude-pinger",
+      "html_url": "https://github.com/shlokkokk/claude-pinger",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "watchers_count": 0,
+      "open_issues_count": 0,
+      "pushed_at": "2026-11-29T16:57:25Z",
+      "updated_at": "2026-11-03T16:18:41Z",
+      "created_at": "2026-08-14T09:49:24Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": true,
+      "readmeLastUpdated": "2026-10-12",
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 11,
+      "uniqueVisitors14d": 3,
+      "trafficClones14d": 10,
+      "viewTrend": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "topReferrers": [
+        {
+          "referrer": "Google",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/claude-pinger",
+          "title": "Overview",
+          "count": 7,
+          "uniques": 3
+        },
+        {
+          "path": "/shlokkokk/claude-pinger/blob/main/scripts/register-discord-commands.js",
+          "title": "/blob/main/scripts/register-discord-commands.js",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/claude-pinger/blob/main/src/index.js",
+          "title": "/blob/main/src/index.js",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/claude-pinger/tree/main/scripts",
+          "title": "/tree/main/scripts",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/claude-pinger/tree/main/src",
+          "title": "/tree/main/src",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "launchesCount": 0,
+      "launches": []
     },
     {
       "id": 1097707027,
@@ -443,10 +443,10 @@
         0,
         0,
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -561,8 +561,8 @@
       "created_at": "2025-10-28T05:33:29Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 6,
-      "healthScore": 70,
+      "daysInactive": 7,
+      "healthScore": 60,
       "isTrending": false,
       "isDead": false,
       "isReadmeStale": true,
@@ -623,8 +623,8 @@
       "created_at": "2026-11-22T20:04:39Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 6,
-      "healthScore": 70,
+      "daysInactive": 7,
+      "healthScore": 60,
       "isTrending": false,
       "isDead": false,
       "isReadmeStale": false,
@@ -684,7 +684,7 @@
       "created_at": "2026-11-21T22:24:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 7,
+      "daysInactive": 8,
       "healthScore": 60,
       "isTrending": false,
       "isDead": false,
@@ -770,7 +770,7 @@
       "created_at": "2026-11-21T22:03:28Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 7,
+      "daysInactive": 8,
       "healthScore": 60,
       "isTrending": false,
       "isDead": false,
@@ -1188,7 +1188,6 @@
       "viewTrend": [
         4,
         4,
-        4,
         0,
         0,
         0,
@@ -1198,6 +1197,7 @@
         1,
         1,
         1,
+        0,
         0,
         0
       ],
@@ -1274,7 +1274,7 @@
       "viewTrend": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1422,7 +1422,7 @@
       "viewTrend": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1646,9 +1646,9 @@
         0,
         0,
         0,
+        1,
+        1,
         0,
-        1,
-        1,
         0,
         0,
         0,
@@ -1863,10 +1863,10 @@
         0,
         0,
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0,
         0
       ],
@@ -1931,7 +1931,7 @@
       "viewTrend": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1972,7 +1972,7 @@
       "created_at": "2025-11-29T07:27:01Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 198,
+      "daysInactive": 199,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2073,7 +2073,7 @@
       "viewTrend": [
         3,
         3,
-        3,
+        0,
         0,
         0,
         0,
@@ -2187,7 +2187,7 @@
       "created_at": "2026-05-04T09:00:02Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 206,
+      "daysInactive": 207,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2368,18 +2368,18 @@
       "pushed_at": "2026-04-20T16:34:52Z",
       "updated_at": "2026-11-29T19:00:14Z",
       "created_at": "2026-03-28T21:35:42Z",
-      "starVelocity24h": 1,
+      "starVelocity24h": 0,
       "forkToStarRatio": 0.33,
       "daysInactive": 223,
-      "healthScore": 45,
+      "healthScore": 40,
       "isTrending": false,
       "isDead": true,
       "isReadmeStale": false,
       "milestoneProjection": {
         "nextMilestone": 10,
-        "daysToMilestone": 49,
-        "avgDailyStars": 0.14,
-        "formattedText": "~49 days to 10 stars"
+        "daysToMilestone": 47,
+        "avgDailyStars": 0.15,
+        "formattedText": "~47 days to 10 stars"
       },
       "recommendation": "Repository is inactive for 30+ days. Consider archiving or scheduling a maintenance run.",
       "crossPlatform": {
@@ -2862,10 +2862,10 @@
         0,
         0,
         0,
+        2,
+        2,
+        2,
         0,
-        2,
-        2,
-        2,
         0,
         0,
         0,
@@ -2939,7 +2939,7 @@
       "viewTrend": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -2986,7 +2986,7 @@
       "created_at": "2025-11-13T19:57:45Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 380,
+      "daysInactive": 381,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -3013,7 +3013,7 @@
       "viewTrend": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
