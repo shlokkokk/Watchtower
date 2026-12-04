@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-04T08:49:28.590Z",
+  "timestamp": "2026-12-04T17:37:01.070Z",
   "username": "shlokkokk",
   "summary": {
     "totalRepos": 43,
     "totalStars": 47,
     "totalForks": 4,
-    "totalOpenIssues": 1,
+    "totalOpenIssues": 2,
     "totalViews14d": 78,
-    "totalClones14d": 2250,
+    "totalClones14d": 2258,
     "followerCount": 23,
     "portfolioHealthAvg": 37,
     "velocityLeader": {
@@ -92,8 +92,8 @@
     },
     {
       "name": "Google",
-      "count": 4,
-      "uniques": 3
+      "count": 3,
+      "uniques": 2
     },
     {
       "name": "Bing",
@@ -123,7 +123,7 @@
       "forks_count": 1,
       "watchers_count": 1,
       "open_issues_count": 0,
-      "pushed_at": "2026-12-03T23:58:18Z",
+      "pushed_at": "2026-12-04T13:21:33Z",
       "updated_at": "2026-08-24T13:27:37Z",
       "created_at": "2025-11-16T17:24:43Z",
       "starVelocity24h": 0,
@@ -215,68 +215,6 @@
       ]
     },
     {
-      "id": 1481152338,
-      "name": "AudioTwin",
-      "full_name": "shlokkokk/AudioTwin",
-      "html_url": "https://github.com/shlokkokk/AudioTwin",
-      "description": null,
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "watchers_count": 0,
-      "open_issues_count": 0,
-      "pushed_at": "2026-12-03T22:24:30Z",
-      "updated_at": "2026-12-02T19:08:22Z",
-      "created_at": "2026-12-02T18:41:29Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": false,
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Status stable. Keep monitoring traffic and user engagement.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 2,
-      "uniqueVisitors14d": 2,
-      "trafficClones14d": 267,
-      "viewTrend": [
-        1,
-        1
-      ],
-      "topReferrers": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/AudioTwin",
-          "title": "Overview",
-          "count": 2,
-          "uniques": 2
-        }
-      ],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
       "id": 1306769567,
       "name": "Watchtower",
       "full_name": "shlokkokk/Watchtower",
@@ -287,7 +225,7 @@
       "forks_count": 0,
       "watchers_count": 1,
       "open_issues_count": 0,
-      "pushed_at": "2026-12-03T15:29:06Z",
+      "pushed_at": "2026-12-04T08:49:30Z",
       "updated_at": "2026-11-12T13:03:00Z",
       "created_at": "2026-07-20T15:49:54Z",
       "starVelocity24h": 0,
@@ -351,6 +289,69 @@
       ]
     },
     {
+      "id": 1481152338,
+      "name": "AudioTwin",
+      "full_name": "shlokkokk/AudioTwin",
+      "html_url": "https://github.com/shlokkokk/AudioTwin",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "watchers_count": 0,
+      "open_issues_count": 0,
+      "pushed_at": "2026-12-03T22:24:30Z",
+      "updated_at": "2026-12-02T19:08:22Z",
+      "created_at": "2026-12-02T18:41:29Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": false,
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Status stable. Keep monitoring traffic and user engagement.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 2,
+      "uniqueVisitors14d": 2,
+      "trafficClones14d": 267,
+      "viewTrend": [
+        1,
+        1,
+        1
+      ],
+      "topReferrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/AudioTwin",
+          "title": "Overview",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "launchesCount": 0,
+      "launches": []
+    },
+    {
       "id": 1451145772,
       "name": "CurioCut",
       "full_name": "shlokkokk/CurioCut",
@@ -366,7 +367,7 @@
       "created_at": "2026-11-09T09:05:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 0,
+      "daysInactive": 1,
       "healthScore": 70,
       "isTrending": false,
       "isDead": false,
@@ -392,7 +393,6 @@
       "trafficClones14d": 411,
       "viewTrend": [
         1,
-        1,
         0,
         0,
         0,
@@ -404,6 +404,7 @@
         0,
         0,
         2,
+        0,
         0
       ],
       "topReferrers": [],
@@ -440,7 +441,7 @@
       "created_at": "2025-10-28T05:33:29Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 1,
+      "daysInactive": 2,
       "healthScore": 70,
       "isTrending": false,
       "isDead": false,
@@ -478,7 +479,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1
       ],
       "topReferrers": [],
@@ -532,12 +533,13 @@
       },
       "trafficViews14d": 7,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 126,
+      "trafficClones14d": 132,
       "viewTrend": [
         0,
         0,
         6,
         1,
+        0,
         0,
         0
       ],
@@ -691,7 +693,7 @@
       "created_at": "2026-11-21T12:42:47Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 10,
+      "daysInactive": 11,
       "healthScore": 60,
       "isTrending": false,
       "isDead": false,
@@ -794,7 +796,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 41,
+      "trafficClones14d": 42,
       "viewTrend": [
         0,
         0,
@@ -1004,7 +1006,7 @@
       "created_at": "2026-09-29T09:06:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 65,
+      "daysInactive": 66,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1126,7 +1128,7 @@
       "created_at": "2026-09-09T10:26:22Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 83,
+      "daysInactive": 84,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1248,7 +1250,7 @@
       "created_at": "2026-07-28T19:04:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 104,
+      "daysInactive": 105,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1309,7 +1311,7 @@
       "created_at": "2026-08-15T17:48:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 109,
+      "daysInactive": 110,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1335,7 +1337,6 @@
       "trafficClones14d": 4,
       "viewTrend": [
         0,
-        0,
         1,
         1,
         1,
@@ -1345,6 +1346,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0
@@ -1395,7 +1397,7 @@
       "created_at": "2026-08-15T07:01:10Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 110,
+      "daysInactive": 111,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1427,11 +1429,11 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
         1,
+        0,
         0,
         0
       ],
@@ -1469,7 +1471,7 @@
       "created_at": "2026-07-26T13:25:12Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 130,
+      "daysInactive": 131,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1551,8 +1553,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 5,
-      "uniqueVisitors14d": 5,
+      "trafficViews14d": 6,
+      "uniqueVisitors14d": 6,
       "trafficClones14d": 14,
       "viewTrend": [
         0,
@@ -1562,11 +1564,11 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
         0,
+        1,
         1,
         1
       ],
@@ -1575,8 +1577,8 @@
         {
           "path": "/shlokkokk/ShellStack",
           "title": "Overview",
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         {
           "path": "/shlokkokk/ShellStack/blob/main/README.md",
@@ -1653,11 +1655,11 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
         1,
+        0,
         0,
         0
       ],
@@ -1683,13 +1685,13 @@
       "stargazers_count": 2,
       "forks_count": 0,
       "watchers_count": 2,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "pushed_at": "2026-07-21T10:50:34Z",
       "updated_at": "2026-08-05T13:15:29Z",
       "created_at": "2026-03-01T11:10:14Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 135,
+      "daysInactive": 136,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1776,7 +1778,6 @@
       "uniqueVisitors14d": 7,
       "trafficClones14d": 5,
       "viewTrend": [
-        1,
         0,
         0,
         0,
@@ -1788,6 +1789,7 @@
         0,
         1,
         3,
+        1,
         1,
         1
       ],
@@ -1831,7 +1833,7 @@
       "created_at": "2026-06-23T13:26:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 163,
+      "daysInactive": 164,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1953,7 +1955,7 @@
       "created_at": "2026-05-14T19:38:05Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 185,
+      "daysInactive": 186,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1979,10 +1981,10 @@
       "trafficClones14d": 9,
       "viewTrend": [
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -2027,7 +2029,7 @@
       "created_at": "2026-05-21T17:01:35Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 196,
+      "daysInactive": 197,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2131,8 +2133,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "topReferrers": [
@@ -2175,7 +2177,7 @@
       "created_at": "2026-05-09T10:53:33Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 1,
-      "daysInactive": 205,
+      "daysInactive": 206,
       "healthScore": 40,
       "isTrending": false,
       "isDead": true,
@@ -2255,7 +2257,7 @@
       "created_at": "2026-04-27T12:58:16Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 206,
+      "daysInactive": 207,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2499,7 +2501,7 @@
       "created_at": "2026-03-28T21:35:42Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0.33,
-      "daysInactive": 227,
+      "daysInactive": 228,
       "healthScore": 40,
       "isTrending": false,
       "isDead": true,
@@ -2567,7 +2569,7 @@
       "created_at": "2026-03-27T13:00:15Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 251,
+      "daysInactive": 252,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2628,7 +2630,7 @@
       "created_at": "2026-01-02T20:49:33Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 260,
+      "daysInactive": 261,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2690,7 +2692,7 @@
       "created_at": "2025-12-26T13:35:46Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 290,
+      "daysInactive": 291,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2819,7 +2821,7 @@
       "created_at": "2025-11-23T05:10:07Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 321,
+      "daysInactive": 322,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2900,7 +2902,7 @@
       "created_at": "2025-12-18T11:30:18Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 350,
+      "daysInactive": 351,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2961,7 +2963,7 @@
       "created_at": "2025-11-10T01:06:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 363,
+      "daysInactive": 364,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2987,7 +2989,7 @@
       "trafficClones14d": 6,
       "viewTrend": [
         2,
-        2,
+        0,
         0,
         0,
         0,
@@ -3041,7 +3043,7 @@
       "created_at": "2025-11-26T16:40:08Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 372,
+      "daysInactive": 373,
       "healthScore": 30,
       "isTrending": false,
       "isDead": true,
@@ -3062,9 +3064,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 2,
-      "uniqueVisitors14d": 2,
-      "trafficClones14d": 4,
+      "trafficViews14d": 1,
+      "uniqueVisitors14d": 1,
+      "trafficClones14d": 5,
       "viewTrend": [
         0,
         0,
@@ -3081,19 +3083,13 @@
         0,
         0
       ],
-      "topReferrers": [
-        {
-          "referrer": "Google",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
+      "topReferrers": [],
       "popularPaths": [
         {
           "path": "/shlokkokk/osint-academy",
           "title": "Overview",
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         }
       ],
       "launchesCount": 0,
@@ -3151,8 +3147,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "topReferrers": [],
