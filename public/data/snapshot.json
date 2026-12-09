@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-09T01:33:53.964Z",
+  "timestamp": "2026-12-09T14:02:47.737Z",
   "username": "shlokkokk",
   "summary": {
     "totalRepos": 43,
     "totalStars": 47,
     "totalForks": 4,
     "totalOpenIssues": 2,
-    "totalViews14d": 58,
-    "totalClones14d": 2063,
+    "totalViews14d": 60,
+    "totalClones14d": 1996,
     "followerCount": 23,
-    "portfolioHealthAvg": 37,
+    "portfolioHealthAvg": 36,
     "velocityLeader": {
-      "name": "Watchtower",
+      "name": "shlokkokk",
       "velocity": 0
     },
     "topReferrerOverall": {
       "name": "github.com",
-      "count": 9,
-      "uniques": 6
+      "count": 8,
+      "uniques": 5
     },
     "trendingCount": 0,
-    "deadCount": 30
+    "deadCount": 28
   },
   "languageBreakdown": [
     {
@@ -87,16 +87,21 @@
   "topReferrers": [
     {
       "name": "github.com",
-      "count": 9,
-      "uniques": 6
+      "count": 8,
+      "uniques": 5
     },
     {
       "name": "Google",
-      "count": 2,
-      "uniques": 2
+      "count": 4,
+      "uniques": 4
     },
     {
-      "name": "Bing",
+      "name": "shlok-shah-portfolio.vercel.app",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "name": "chatgpt.com",
       "count": 1,
       "uniques": 1
     },
@@ -108,80 +113,6 @@
   ],
   "repos": [
     {
-      "id": 1306769567,
-      "name": "Watchtower",
-      "full_name": "shlokkokk/Watchtower",
-      "html_url": "https://github.com/shlokkokk/Watchtower",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "watchers_count": 1,
-      "open_issues_count": 0,
-      "pushed_at": "2026-12-08T15:04:47Z",
-      "updated_at": "2026-11-12T13:03:00Z",
-      "created_at": "2026-07-20T15:49:54Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": true,
-      "readmeLastUpdated": "2026-07-25",
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 2,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 0,
-      "uniqueVisitors14d": 0,
-      "trafficClones14d": 281,
-      "viewTrend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [],
-      "popularPaths": [],
-      "launchesCount": 1,
-      "launches": [
-        {
-          "id": "devto-4198717",
-          "date": "2026-07-21",
-          "repo": "Watchtower",
-          "platform": "Dev.to",
-          "title": "Building Watchtower: An Autonomous Portfolio Intelligence System with Real-Time Cross-Platform Telemetry",
-          "url": "https://dev.to/shlokkokk/building-watchtower-an-autonomous-portfolio-intelligence-system-with-real-time-cross-platform-1685",
-          "views": 0,
-          "reactions": 2,
-          "comments": 0
-        }
-      ]
-    },
-    {
       "id": 1097707027,
       "name": "shlokkokk",
       "full_name": "shlokkokk/shlokkokk",
@@ -192,7 +123,7 @@
       "forks_count": 1,
       "watchers_count": 1,
       "open_issues_count": 0,
-      "pushed_at": "2026-12-08T09:59:44Z",
+      "pushed_at": "2026-12-09T09:57:11Z",
       "updated_at": "2026-08-24T13:27:37Z",
       "created_at": "2025-11-16T17:24:43Z",
       "starVelocity24h": 0,
@@ -218,9 +149,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 0,
-      "uniqueVisitors14d": 0,
-      "trafficClones14d": 164,
+      "trafficViews14d": 6,
+      "uniqueVisitors14d": 1,
+      "trafficClones14d": 158,
       "viewTrend": [
         0,
         0,
@@ -235,10 +166,41 @@
         0,
         0,
         0,
-        0
+        6
       ],
       "topReferrers": [],
-      "popularPaths": [],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/shlokkokk/blob/main/assets/dark.svg",
+          "title": "/blob/main/assets/dark.svg",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/shlokkokk",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/shlokkokk/blob/main/assets/peralta-2.gif",
+          "title": "/blob/main/assets/peralta-2.gif",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/shlokkokk/blob/main/assets/peralta-3.gif",
+          "title": "/blob/main/assets/peralta-3.gif",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/shlokkokk/blob/main/assets/peralta.gif",
+          "title": "/blob/main/assets/peralta.gif",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
       "launchesCount": 3,
       "launches": [
         {
@@ -272,6 +234,80 @@
           "url": "https://dev.to/shlokkokk/how-i-automated-claudes-5-hour-usage-window-with-cloudflare-workers-puppeteer-550m",
           "views": 0,
           "reactions": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "id": 1306769567,
+      "name": "Watchtower",
+      "full_name": "shlokkokk/Watchtower",
+      "html_url": "https://github.com/shlokkokk/Watchtower",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "watchers_count": 1,
+      "open_issues_count": 0,
+      "pushed_at": "2026-12-09T01:33:55Z",
+      "updated_at": "2026-11-12T13:03:00Z",
+      "created_at": "2026-07-20T15:49:54Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": true,
+      "readmeLastUpdated": "2026-07-25",
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 2,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 0,
+      "uniqueVisitors14d": 0,
+      "trafficClones14d": 267,
+      "viewTrend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "topReferrers": [],
+      "popularPaths": [],
+      "launchesCount": 1,
+      "launches": [
+        {
+          "id": "devto-4198717",
+          "date": "2026-07-21",
+          "repo": "Watchtower",
+          "platform": "Dev.to",
+          "title": "Building Watchtower: An Autonomous Portfolio Intelligence System with Real-Time Cross-Platform Telemetry",
+          "url": "https://dev.to/shlokkokk/building-watchtower-an-autonomous-portfolio-intelligence-system-with-real-time-cross-platform-1685",
+          "views": 0,
+          "reactions": 2,
           "comments": 0
         }
       ]
@@ -316,10 +352,9 @@
       },
       "trafficViews14d": 4,
       "uniqueVisitors14d": 4,
-      "trafficClones14d": 19,
+      "trafficClones14d": 33,
       "viewTrend": [
         1,
-        1,
         0,
         0,
         0,
@@ -331,7 +366,8 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
       "topReferrers": [],
       "popularPaths": [
@@ -393,9 +429,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 3,
-      "uniqueVisitors14d": 1,
-      "trafficClones14d": 495,
+      "trafficViews14d": 4,
+      "uniqueVisitors14d": 2,
+      "trafficClones14d": 470,
       "viewTrend": [
         0,
         0,
@@ -410,14 +446,26 @@
         0,
         0,
         0,
-        0
+        1
       ],
-      "topReferrers": [],
+      "topReferrers": [
+        {
+          "referrer": "shlok-shah-portfolio.vercel.app",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
       "popularPaths": [
         {
           "path": "/shlokkokk/CurioCut/actions/workflows/daily-shorts.yml",
           "title": "/actions/workflows/daily-shorts.yml",
           "count": 2,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/CurioCut",
+          "title": "Overview",
+          "count": 1,
           "uniques": 1
         },
         {
@@ -469,10 +517,10 @@
       },
       "trafficViews14d": 2,
       "uniqueVisitors14d": 2,
-      "trafficClones14d": 571,
+      "trafficClones14d": 580,
       "viewTrend": [
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -520,8 +568,8 @@
       "created_at": "2025-10-28T05:33:29Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 6,
-      "healthScore": 70,
+      "daysInactive": 7,
+      "healthScore": 60,
       "isTrending": false,
       "isDead": false,
       "isReadmeStale": true,
@@ -544,10 +592,10 @@
       },
       "trafficViews14d": 1,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 39,
+      "trafficClones14d": 35,
       "viewTrend": [
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -612,7 +660,7 @@
       },
       "trafficViews14d": 7,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 141,
+      "trafficClones14d": 142,
       "viewTrend": [
         0,
         0,
@@ -699,7 +747,7 @@
       },
       "trafficViews14d": 2,
       "uniqueVisitors14d": 2,
-      "trafficClones14d": 33,
+      "trafficClones14d": 32,
       "viewTrend": [
         0,
         0,
@@ -712,9 +760,9 @@
         0,
         0,
         0,
-        0,
         1,
-        1
+        1,
+        0
       ],
       "topReferrers": [
         {
@@ -750,7 +798,7 @@
       "created_at": "2026-11-21T12:42:47Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 15,
+      "daysInactive": 16,
       "healthScore": 50,
       "isTrending": false,
       "isDead": false,
@@ -773,7 +821,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 24,
+      "trafficClones14d": 13,
       "viewTrend": [
         0,
         0,
@@ -834,7 +882,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 16,
+      "trafficClones14d": 11,
       "viewTrend": [
         0,
         0,
@@ -895,7 +943,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 13,
+      "trafficClones14d": 12,
       "viewTrend": [
         0,
         0,
@@ -956,7 +1004,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 12,
+      "trafficClones14d": 11,
       "viewTrend": [
         0,
         0,
@@ -994,7 +1042,7 @@
       "created_at": "2026-09-29T09:06:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 70,
+      "daysInactive": 71,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1017,7 +1065,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 5,
+      "trafficClones14d": 4,
       "viewTrend": [
         0,
         0,
@@ -1055,7 +1103,7 @@
       "created_at": "2026-09-22T05:07:35Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 76,
+      "daysInactive": 77,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1116,7 +1164,7 @@
       "created_at": "2026-09-09T10:26:22Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 88,
+      "daysInactive": 89,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1200,7 +1248,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 8,
+      "trafficClones14d": 7,
       "viewTrend": [
         0,
         0,
@@ -1238,7 +1286,7 @@
       "created_at": "2026-07-28T19:04:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 109,
+      "daysInactive": 110,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1299,7 +1347,7 @@
       "created_at": "2026-08-15T17:48:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 114,
+      "daysInactive": 115,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1320,8 +1368,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 6,
-      "uniqueVisitors14d": 4,
+      "trafficViews14d": 2,
+      "uniqueVisitors14d": 2,
       "trafficClones14d": 6,
       "viewTrend": [
         0,
@@ -1342,28 +1390,16 @@
       "topReferrers": [
         {
           "referrer": "github.com",
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/shlokkokk/cloudstream-ios",
           "title": "Overview",
-          "count": 4,
-          "uniques": 4
-        },
-        {
-          "path": "/shlokkokk/cloudstream-ios/blob/main/public/app.css",
-          "title": "/blob/main/public/app.css",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/cloudstream-ios/tree/main/public",
-          "title": "/tree/main/public",
-          "count": 1,
-          "uniques": 1
+          "count": 2,
+          "uniques": 2
         }
       ],
       "launchesCount": 0,
@@ -1406,8 +1442,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 3,
-      "uniqueVisitors14d": 3,
+      "trafficViews14d": 2,
+      "uniqueVisitors14d": 2,
       "trafficClones14d": 11,
       "viewTrend": [
         0,
@@ -1425,19 +1461,13 @@
         0,
         0
       ],
-      "topReferrers": [
-        {
-          "referrer": "Bing",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
+      "topReferrers": [],
       "popularPaths": [
         {
           "path": "/shlokkokk/window-fx",
           "title": "Overview",
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         }
       ],
       "launchesCount": 0,
@@ -1459,7 +1489,7 @@
       "created_at": "2026-07-26T13:25:12Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 135,
+      "daysInactive": 136,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1588,7 +1618,7 @@
       "created_at": "2026-03-01T11:10:14Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 140,
+      "daysInactive": 141,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1612,14 +1642,14 @@
       },
       "trafficViews14d": 5,
       "uniqueVisitors14d": 2,
-      "trafficClones14d": 11,
+      "trafficClones14d": 13,
       "viewTrend": [
         0,
+        5,
+        5,
+        5,
+        5,
         0,
-        5,
-        5,
-        5,
-        5,
         0,
         0,
         0,
@@ -1684,7 +1714,7 @@
       "daysInactive": 146,
       "healthScore": 25,
       "isTrending": false,
-      "isDead": true,
+      "isDead": false,
       "isReadmeStale": false,
       "milestoneProjection": {
         "nextMilestone": 10,
@@ -1702,8 +1732,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 8,
-      "uniqueVisitors14d": 6,
+      "trafficViews14d": 11,
+      "uniqueVisitors14d": 8,
       "trafficClones14d": 8,
       "viewTrend": [
         1,
@@ -1711,7 +1741,6 @@
         1,
         1,
         1,
-        1,
         0,
         0,
         0,
@@ -1719,15 +1748,28 @@
         0,
         0,
         0,
-        0
+        0,
+        3
       ],
-      "topReferrers": [],
+      "topReferrers": [
+        {
+          "referrer": "chatgpt.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
       "popularPaths": [
         {
           "path": "/shlokkokk/bgi-setup",
           "title": "Overview",
-          "count": 6,
-          "uniques": 6
+          "count": 8,
+          "uniques": 8
+        },
+        {
+          "path": "/shlokkokk/bgi-setup/blob/main/graphics.h",
+          "title": "/blob/main/graphics.h",
+          "count": 1,
+          "uniques": 1
         },
         {
           "path": "/shlokkokk/bgi-setup/blob/main/libbgi.a",
@@ -1761,7 +1803,7 @@
       "created_at": "2026-06-23T13:26:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 168,
+      "daysInactive": 169,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1978,8 +2020,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 1,
-      "uniqueVisitors14d": 1,
+      "trafficViews14d": 0,
+      "uniqueVisitors14d": 0,
       "trafficClones14d": 3,
       "viewTrend": [
         0,
@@ -1998,14 +2040,7 @@
         0
       ],
       "topReferrers": [],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/VitaLink",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
+      "popularPaths": [],
       "launchesCount": 0,
       "launches": []
     },
@@ -2028,7 +2063,7 @@
       "daysInactive": 208,
       "healthScore": 25,
       "isTrending": false,
-      "isDead": false,
+      "isDead": true,
       "isReadmeStale": false,
       "milestoneProjection": {
         "nextMilestone": 10,
@@ -2048,10 +2083,9 @@
       },
       "trafficViews14d": 3,
       "uniqueVisitors14d": 3,
-      "trafficClones14d": 17,
+      "trafficClones14d": 14,
       "viewTrend": [
         0,
-        0,
         1,
         1,
         1,
@@ -2063,7 +2097,8 @@
         0,
         0,
         1,
-        1
+        1,
+        0
       ],
       "topReferrers": [
         {
@@ -2120,8 +2155,8 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 3,
-      "uniqueVisitors14d": 1,
+      "trafficViews14d": 0,
+      "uniqueVisitors14d": 0,
       "trafficClones14d": 7,
       "viewTrend": [
         0,
@@ -2140,26 +2175,7 @@
         0
       ],
       "topReferrers": [],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/github-playground-lab",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/github-playground-lab/issues",
-          "title": "/issues",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/github-playground-lab/pulls",
-          "title": "/pulls",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
+      "popularPaths": [],
       "launchesCount": 0,
       "launches": []
     },
@@ -2179,7 +2195,7 @@
       "created_at": "2026-04-27T12:58:16Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 211,
+      "daysInactive": 212,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2202,7 +2218,7 @@
       },
       "trafficViews14d": 1,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 7,
+      "trafficClones14d": 10,
       "viewTrend": [
         0,
         0,
@@ -2213,9 +2229,9 @@
         0,
         0,
         0,
+        1,
+        1,
         0,
-        1,
-        1,
         0,
         0
       ],
@@ -2270,7 +2286,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 9,
+      "trafficClones14d": 8,
       "viewTrend": [
         0,
         0,
@@ -2308,130 +2324,8 @@
       "created_at": "2025-11-11T22:03:51Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 216,
+      "daysInactive": 217,
       "healthScore": 25,
-      "isTrending": false,
-      "isDead": true,
-      "isReadmeStale": false,
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Repository is inactive for 30+ days. Consider archiving or scheduling a maintenance run.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 0,
-      "uniqueVisitors14d": 0,
-      "trafficClones14d": 9,
-      "viewTrend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [],
-      "popularPaths": [],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
-      "id": 1121146578,
-      "name": "zerorisk-sentinel",
-      "full_name": "shlokkokk/zerorisk-sentinel",
-      "html_url": "https://github.com/shlokkokk/zerorisk-sentinel",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "watchers_count": 2,
-      "open_issues_count": 0,
-      "pushed_at": "2026-05-06T07:14:04Z",
-      "updated_at": "2026-07-21T13:12:07Z",
-      "created_at": "2025-12-22T14:08:35Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 216,
-      "healthScore": 25,
-      "isTrending": false,
-      "isDead": true,
-      "isReadmeStale": false,
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Repository is inactive for 30+ days. Consider archiving or scheduling a maintenance run.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 0,
-      "uniqueVisitors14d": 0,
-      "trafficClones14d": 16,
-      "viewTrend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [],
-      "popularPaths": [],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
-      "id": 1194827901,
-      "name": "SwipeClean",
-      "full_name": "shlokkokk/SwipeClean",
-      "html_url": "https://github.com/shlokkokk/SwipeClean",
-      "description": "SwipeClean turns photo cleanup into a fast, addictive swipe game, helping you declutter huge folders in minutes while keeping everything local and under your control.",
-      "language": "TypeScript",
-      "stargazers_count": 3,
-      "forks_count": 1,
-      "watchers_count": 3,
-      "open_issues_count": 0,
-      "pushed_at": "2026-04-20T16:34:52Z",
-      "updated_at": "2026-11-29T19:00:14Z",
-      "created_at": "2026-03-28T21:35:42Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0.33,
-      "daysInactive": 232,
-      "healthScore": 40,
       "isTrending": false,
       "isDead": true,
       "isReadmeStale": false,
@@ -2476,22 +2370,22 @@
       "launches": []
     },
     {
-      "id": 1193653695,
-      "name": "CyberForge-Atlas",
-      "full_name": "shlokkokk/CyberForge-Atlas",
-      "html_url": "https://github.com/shlokkokk/CyberForge-Atlas",
+      "id": 1121146578,
+      "name": "zerorisk-sentinel",
+      "full_name": "shlokkokk/zerorisk-sentinel",
+      "html_url": "https://github.com/shlokkokk/zerorisk-sentinel",
       "description": null,
       "language": "JavaScript",
-      "stargazers_count": 1,
+      "stargazers_count": 2,
       "forks_count": 0,
-      "watchers_count": 1,
+      "watchers_count": 2,
       "open_issues_count": 0,
-      "pushed_at": "2026-03-27T13:06:03Z",
-      "updated_at": "2026-08-05T13:15:54Z",
-      "created_at": "2026-03-27T13:00:15Z",
+      "pushed_at": "2026-05-06T07:14:04Z",
+      "updated_at": "2026-07-21T13:12:07Z",
+      "created_at": "2025-12-22T14:08:35Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 256,
+      "daysInactive": 217,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2514,7 +2408,142 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 4,
+      "trafficClones14d": 8,
+      "viewTrend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "topReferrers": [],
+      "popularPaths": [],
+      "launchesCount": 0,
+      "launches": []
+    },
+    {
+      "id": 1194827901,
+      "name": "SwipeClean",
+      "full_name": "shlokkokk/SwipeClean",
+      "html_url": "https://github.com/shlokkokk/SwipeClean",
+      "description": "SwipeClean turns photo cleanup into a fast, addictive swipe game, helping you declutter huge folders in minutes while keeping everything local and under your control.",
+      "language": "TypeScript",
+      "stargazers_count": 3,
+      "forks_count": 1,
+      "watchers_count": 3,
+      "open_issues_count": 0,
+      "pushed_at": "2026-04-20T16:34:52Z",
+      "updated_at": "2026-11-29T19:00:14Z",
+      "created_at": "2026-03-28T21:35:42Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0.33,
+      "daysInactive": 232,
+      "healthScore": 40,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": false,
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Repository is inactive for 30+ days. Consider archiving or scheduling a maintenance run.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 1,
+      "uniqueVisitors14d": 1,
+      "trafficClones14d": 7,
+      "viewTrend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "topReferrers": [
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/SwipeClean",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "launchesCount": 0,
+      "launches": []
+    },
+    {
+      "id": 1193653695,
+      "name": "CyberForge-Atlas",
+      "full_name": "shlokkokk/CyberForge-Atlas",
+      "html_url": "https://github.com/shlokkokk/CyberForge-Atlas",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "watchers_count": 1,
+      "open_issues_count": 0,
+      "pushed_at": "2026-03-27T13:06:03Z",
+      "updated_at": "2026-08-05T13:15:54Z",
+      "created_at": "2026-03-27T13:00:15Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 257,
+      "healthScore": 25,
+      "isTrending": false,
+      "isDead": true,
+      "isReadmeStale": false,
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Repository is inactive for 30+ days. Consider archiving or scheduling a maintenance run.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 0,
+      "uniqueVisitors14d": 0,
+      "trafficClones14d": 3,
       "viewTrend": [
         0,
         0,
@@ -2576,7 +2605,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 6,
+      "trafficClones14d": 3,
       "viewTrend": [
         0,
         0,
@@ -2637,7 +2666,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 9,
+      "trafficClones14d": 5,
       "viewTrend": [
         0,
         0,
@@ -2736,7 +2765,7 @@
       "created_at": "2025-11-23T05:10:07Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 326,
+      "daysInactive": 327,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2760,7 +2789,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 9,
+      "trafficClones14d": 8,
       "viewTrend": [
         0,
         0,
@@ -2798,7 +2827,7 @@
       "created_at": "2025-12-18T11:30:18Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 355,
+      "daysInactive": 356,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2821,7 +2850,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 6,
+      "trafficClones14d": 5,
       "viewTrend": [
         0,
         0,
@@ -2859,7 +2888,7 @@
       "created_at": "2025-11-10T01:06:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 368,
+      "daysInactive": 369,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2882,14 +2911,14 @@
       },
       "trafficViews14d": 3,
       "uniqueVisitors14d": 3,
-      "trafficClones14d": 5,
+      "trafficClones14d": 3,
       "viewTrend": [
         0,
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -2936,7 +2965,7 @@
       "daysInactive": 377,
       "healthScore": 30,
       "isTrending": false,
-      "isDead": true,
+      "isDead": false,
       "isReadmeStale": false,
       "milestoneProjection": {
         "nextMilestone": 10,
@@ -2954,9 +2983,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 1,
+      "trafficViews14d": 2,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 9,
+      "trafficClones14d": 8,
       "viewTrend": [
         0,
         0,
@@ -2971,13 +3000,25 @@
         0,
         0,
         0,
-        0
+        2
       ],
-      "topReferrers": [],
+      "topReferrers": [
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
       "popularPaths": [
         {
           "path": "/shlokkokk/osint-academy",
           "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/osint-academy/blob/main/LICENSE",
+          "title": "/blob/main/LICENSE",
           "count": 1,
           "uniques": 1
         }
@@ -3022,9 +3063,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 2,
-      "uniqueVisitors14d": 2,
-      "trafficClones14d": 4,
+      "trafficViews14d": 1,
+      "uniqueVisitors14d": 1,
+      "trafficClones14d": 5,
       "viewTrend": [
         0,
         0,
@@ -3046,8 +3087,8 @@
         {
           "path": "/shlokkokk/keylogger",
           "title": "Overview",
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         }
       ],
       "launchesCount": 0,
