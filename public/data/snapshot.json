@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-22T08:19:22.074Z",
+  "timestamp": "2026-12-22T16:24:38.603Z",
   "username": "shlokkokk",
   "summary": {
     "totalRepos": 45,
     "totalStars": 48,
     "totalForks": 5,
-    "totalOpenIssues": 3,
-    "totalViews14d": 138,
-    "totalClones14d": 2396,
+    "totalOpenIssues": 4,
+    "totalViews14d": 139,
+    "totalClones14d": 2415,
     "followerCount": 23,
     "portfolioHealthAvg": 37,
     "velocityLeader": {
-      "name": "shlokkokk",
+      "name": "ezer",
       "velocity": 0
     },
     "topReferrerOverall": {
@@ -128,6 +128,186 @@
   ],
   "repos": [
     {
+      "id": 1501959756,
+      "name": "ezer",
+      "full_name": "shlokkokk/ezer",
+      "html_url": "https://github.com/shlokkokk/ezer",
+      "description": null,
+      "language": "Kotlin",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "watchers_count": 0,
+      "open_issues_count": 1,
+      "pushed_at": "2026-12-22T13:15:39Z",
+      "updated_at": "2026-12-20T13:49:17Z",
+      "created_at": "2026-12-18T11:45:30Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": false,
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Receiving traffic but no stars. Consider reviewing the repository description and Topics to improve conversion.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 70,
+      "uniqueVisitors14d": 3,
+      "trafficClones14d": 1104,
+      "viewTrend": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        13,
+        13,
+        13,
+        0,
+        0
+      ],
+      "topReferrers": [
+        {
+          "referrer": "github.com",
+          "count": 9,
+          "uniques": 3
+        },
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/ezer",
+          "title": "Overview",
+          "count": 23,
+          "uniques": 3
+        },
+        {
+          "path": "/shlokkokk/ezer/graphs/contributors",
+          "title": "/graphs/contributors",
+          "count": 11,
+          "uniques": 2
+        },
+        {
+          "path": "/shlokkokk/ezer/releases",
+          "title": "/releases",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/ezer/pulls",
+          "title": "/pulls",
+          "count": 3,
+          "uniques": 2
+        },
+        {
+          "path": "/shlokkokk/ezer/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
+          "title": "/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
+          "count": 3,
+          "uniques": 1
+        }
+      ],
+      "launchesCount": 0,
+      "launches": []
+    },
+    {
+      "id": 1306769567,
+      "name": "Watchtower",
+      "full_name": "shlokkokk/Watchtower",
+      "html_url": "https://github.com/shlokkokk/Watchtower",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "watchers_count": 1,
+      "open_issues_count": 0,
+      "pushed_at": "2026-12-22T08:19:23Z",
+      "updated_at": "2026-11-12T13:03:00Z",
+      "created_at": "2026-07-20T15:49:54Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": true,
+      "readmeLastUpdated": "2026-07-25",
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 2,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 1,
+      "uniqueVisitors14d": 1,
+      "trafficClones14d": 377,
+      "viewTrend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "topReferrers": [],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/Watchtower",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "launchesCount": 1,
+      "launches": [
+        {
+          "id": "devto-4198717",
+          "date": "2026-07-21",
+          "repo": "Watchtower",
+          "platform": "Dev.to",
+          "title": "Building Watchtower: An Autonomous Portfolio Intelligence System with Real-Time Cross-Platform Telemetry",
+          "url": "https://dev.to/shlokkokk/building-watchtower-an-autonomous-portfolio-intelligence-system-with-real-time-cross-platform-1685",
+          "views": 0,
+          "reactions": 2,
+          "comments": 0
+        }
+      ]
+    },
+    {
       "id": 1097707027,
       "name": "shlokkokk",
       "full_name": "shlokkokk/shlokkokk",
@@ -166,7 +346,7 @@
       },
       "trafficViews14d": 7,
       "uniqueVisitors14d": 2,
-      "trafficClones14d": 167,
+      "trafficClones14d": 166,
       "viewTrend": [
         0,
         0,
@@ -177,11 +357,11 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
       "topReferrers": [],
       "popularPaths": [
@@ -254,185 +434,6 @@
       ]
     },
     {
-      "id": 1306769567,
-      "name": "Watchtower",
-      "full_name": "shlokkokk/Watchtower",
-      "html_url": "https://github.com/shlokkokk/Watchtower",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "watchers_count": 1,
-      "open_issues_count": 0,
-      "pushed_at": "2026-12-22T01:09:05Z",
-      "updated_at": "2026-11-12T13:03:00Z",
-      "created_at": "2026-07-20T15:49:54Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": true,
-      "readmeLastUpdated": "2026-07-25",
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Code has been updated but README hasn't been touched in over 30 days. Recommend updating documentation.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 2,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 1,
-      "uniqueVisitors14d": 1,
-      "trafficClones14d": 377,
-      "viewTrend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/Watchtower",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "launchesCount": 1,
-      "launches": [
-        {
-          "id": "devto-4198717",
-          "date": "2026-07-21",
-          "repo": "Watchtower",
-          "platform": "Dev.to",
-          "title": "Building Watchtower: An Autonomous Portfolio Intelligence System with Real-Time Cross-Platform Telemetry",
-          "url": "https://dev.to/shlokkokk/building-watchtower-an-autonomous-portfolio-intelligence-system-with-real-time-cross-platform-1685",
-          "views": 0,
-          "reactions": 2,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "id": 1501959756,
-      "name": "ezer",
-      "full_name": "shlokkokk/ezer",
-      "html_url": "https://github.com/shlokkokk/ezer",
-      "description": null,
-      "language": "Kotlin",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "watchers_count": 0,
-      "open_issues_count": 0,
-      "pushed_at": "2026-12-21T18:15:19Z",
-      "updated_at": "2026-12-20T13:49:17Z",
-      "created_at": "2026-12-18T11:45:30Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": false,
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Receiving traffic but no stars. Consider reviewing the repository description and Topics to improve conversion.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 70,
-      "uniqueVisitors14d": 3,
-      "trafficClones14d": 1104,
-      "viewTrend": [
-        17,
-        17,
-        17,
-        17,
-        17,
-        13,
-        13,
-        13,
-        0
-      ],
-      "topReferrers": [
-        {
-          "referrer": "github.com",
-          "count": 9,
-          "uniques": 3
-        },
-        {
-          "referrer": "Google",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/ezer",
-          "title": "Overview",
-          "count": 23,
-          "uniques": 3
-        },
-        {
-          "path": "/shlokkokk/ezer/graphs/contributors",
-          "title": "/graphs/contributors",
-          "count": 11,
-          "uniques": 2
-        },
-        {
-          "path": "/shlokkokk/ezer/releases",
-          "title": "/releases",
-          "count": 4,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/ezer/pulls",
-          "title": "/pulls",
-          "count": 3,
-          "uniques": 2
-        },
-        {
-          "path": "/shlokkokk/ezer/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
-          "title": "/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
-          "count": 3,
-          "uniques": 1
-        }
-      ],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
       "id": 1334031924,
       "name": "claude-pinger",
       "full_name": "shlokkokk/claude-pinger",
@@ -448,7 +449,7 @@
       "created_at": "2026-08-14T09:49:24Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 3,
+      "daysInactive": 4,
       "healthScore": 70,
       "isTrending": false,
       "isDead": false,
@@ -615,8 +616,8 @@
       "created_at": "2026-11-09T09:05:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 6,
-      "healthScore": 70,
+      "daysInactive": 7,
+      "healthScore": 60,
       "isTrending": false,
       "isDead": false,
       "isReadmeStale": false,
@@ -727,7 +728,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1
       ],
       "topReferrers": [],
@@ -792,7 +793,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 24,
+      "trafficClones14d": 28,
       "viewTrend": [
         0,
         0,
@@ -830,7 +831,7 @@
       "created_at": "2025-10-28T05:33:29Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 19,
+      "daysInactive": 20,
       "healthScore": 50,
       "isTrending": false,
       "isDead": false,
@@ -953,7 +954,7 @@
       "created_at": "2026-11-21T12:42:47Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 28,
+      "daysInactive": 29,
       "healthScore": 50,
       "isTrending": false,
       "isDead": false,
@@ -1197,7 +1198,7 @@
       "created_at": "2026-09-29T09:06:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 83,
+      "daysInactive": 84,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1220,7 +1221,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 3,
+      "trafficClones14d": 4,
       "viewTrend": [
         0,
         0,
@@ -1319,7 +1320,7 @@
       "created_at": "2026-09-09T10:26:22Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 101,
+      "daysInactive": 102,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1441,7 +1442,7 @@
       "created_at": "2026-07-28T19:04:11Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 122,
+      "daysInactive": 123,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1502,7 +1503,7 @@
       "created_at": "2026-08-15T17:48:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 127,
+      "daysInactive": 128,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1525,7 +1526,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 3,
+      "trafficClones14d": 4,
       "viewTrend": [
         0,
         0,
@@ -1563,7 +1564,7 @@
       "created_at": "2026-08-15T07:01:10Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 128,
+      "daysInactive": 129,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1586,18 +1587,18 @@
       },
       "trafficViews14d": 2,
       "uniqueVisitors14d": 2,
-      "trafficClones14d": 3,
+      "trafficClones14d": 4,
       "viewTrend": [
         0,
         0,
         0,
         0,
+        1,
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -1642,7 +1643,7 @@
       "created_at": "2026-07-26T13:25:12Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 148,
+      "daysInactive": 149,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -1771,7 +1772,7 @@
       "created_at": "2026-03-01T11:10:14Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0.5,
-      "daysInactive": 153,
+      "daysInactive": 154,
       "healthScore": 40,
       "isTrending": false,
       "isDead": true,
@@ -1918,7 +1919,7 @@
       "created_at": "2026-06-23T13:26:44Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 181,
+      "daysInactive": 182,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2196,10 +2197,10 @@
         0,
         0,
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0
       ],
       "topReferrers": [
@@ -2302,7 +2303,7 @@
       "created_at": "2026-04-27T12:58:16Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 224,
+      "daysInactive": 225,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2399,7 +2400,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 5,
+      "trafficClones14d": 7,
       "viewTrend": [
         0,
         0,
@@ -2460,7 +2461,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 7,
+      "trafficClones14d": 8,
       "viewTrend": [
         0,
         0,
@@ -2521,7 +2522,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 0,
+      "trafficClones14d": 7,
       "viewTrend": [
         0,
         0,
@@ -2633,7 +2634,7 @@
       "created_at": "2026-03-27T13:00:15Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 269,
+      "daysInactive": 270,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2694,7 +2695,7 @@
       "created_at": "2026-01-02T20:49:33Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 278,
+      "daysInactive": 279,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2756,7 +2757,7 @@
       "created_at": "2025-12-26T13:35:46Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 308,
+      "daysInactive": 309,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2885,7 +2886,7 @@
       "created_at": "2025-11-23T05:10:07Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 339,
+      "daysInactive": 340,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -2909,7 +2910,7 @@
       },
       "trafficViews14d": 0,
       "uniqueVisitors14d": 0,
-      "trafficClones14d": 7,
+      "trafficClones14d": 8,
       "viewTrend": [
         0,
         0,
@@ -2947,7 +2948,7 @@
       "created_at": "2025-12-18T11:30:18Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 368,
+      "daysInactive": 369,
       "healthScore": 25,
       "isTrending": false,
       "isDead": true,
@@ -3008,7 +3009,7 @@
       "created_at": "2025-11-10T01:06:50Z",
       "starVelocity24h": 0,
       "forkToStarRatio": 0,
-      "daysInactive": 381,
+      "daysInactive": 382,
       "healthScore": 25,
       "isTrending": false,
       "isDead": false,
@@ -3029,9 +3030,9 @@
         "redditPoints": 0,
         "redditComments": 0
       },
-      "trafficViews14d": 4,
-      "uniqueVisitors14d": 4,
-      "trafficClones14d": 8,
+      "trafficViews14d": 5,
+      "uniqueVisitors14d": 5,
+      "trafficClones14d": 9,
       "viewTrend": [
         0,
         0,
@@ -3042,7 +3043,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
@@ -3053,8 +3054,8 @@
         {
           "path": "/shlokkokk/open-ports-scanner",
           "title": "Overview",
-          "count": 4,
-          "uniques": 4
+          "count": 5,
+          "uniques": 5
         }
       ],
       "launchesCount": 0,
@@ -3179,7 +3180,7 @@
       },
       "trafficViews14d": 1,
       "uniqueVisitors14d": 1,
-      "trafficClones14d": 4,
+      "trafficClones14d": 5,
       "viewTrend": [
         0,
         0,
