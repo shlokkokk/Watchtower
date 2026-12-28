@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T23:25:15.149Z",
+  "timestamp": "2026-12-28T01:52:51.781Z",
   "username": "shlokkokk",
   "summary": {
     "totalRepos": 45,
@@ -11,7 +11,7 @@
     "followerCount": 23,
     "portfolioHealthAvg": 34,
     "velocityLeader": {
-      "name": "ezer",
+      "name": "Watchtower",
       "velocity": 0
     },
     "topReferrerOverall": {
@@ -108,109 +108,6 @@
   ],
   "repos": [
     {
-      "id": 1501959756,
-      "name": "ezer",
-      "full_name": "shlokkokk/ezer",
-      "html_url": "https://github.com/shlokkokk/ezer",
-      "description": null,
-      "language": "Kotlin",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "watchers_count": 0,
-      "open_issues_count": 0,
-      "pushed_at": "2026-12-27T22:08:00Z",
-      "updated_at": "2026-12-20T13:49:17Z",
-      "created_at": "2026-12-18T11:45:30Z",
-      "starVelocity24h": 0,
-      "forkToStarRatio": 0,
-      "daysInactive": 0,
-      "healthScore": 70,
-      "isTrending": false,
-      "isDead": false,
-      "isReadmeStale": false,
-      "milestoneProjection": {
-        "nextMilestone": 10,
-        "daysToMilestone": null,
-        "avgDailyStars": 0,
-        "formattedText": "Steady pace"
-      },
-      "recommendation": "Receiving traffic but no stars. Consider reviewing the repository description and Topics to improve conversion.",
-      "crossPlatform": {
-        "devtoViews": 0,
-        "devtoReactions": 0,
-        "devtoComments": 0,
-        "hnPoints": 0,
-        "hnComments": 0,
-        "redditPoints": 0,
-        "redditComments": 0
-      },
-      "trafficViews14d": 83,
-      "uniqueVisitors14d": 4,
-      "trafficClones14d": 6304,
-      "viewTrend": [
-        0,
-        7,
-        7,
-        7,
-        7,
-        6,
-        6,
-        6,
-        6,
-        6,
-        0,
-        0,
-        0,
-        0
-      ],
-      "topReferrers": [
-        {
-          "referrer": "github.com",
-          "count": 9,
-          "uniques": 3
-        },
-        {
-          "referrer": "Google",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
-      "popularPaths": [
-        {
-          "path": "/shlokkokk/ezer",
-          "title": "Overview",
-          "count": 24,
-          "uniques": 4
-        },
-        {
-          "path": "/shlokkokk/ezer/graphs/contributors",
-          "title": "/graphs/contributors",
-          "count": 12,
-          "uniques": 2
-        },
-        {
-          "path": "/shlokkokk/ezer/pulls",
-          "title": "/pulls",
-          "count": 7,
-          "uniques": 2
-        },
-        {
-          "path": "/shlokkokk/ezer/releases",
-          "title": "/releases",
-          "count": 4,
-          "uniques": 1
-        },
-        {
-          "path": "/shlokkokk/ezer/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
-          "title": "/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
-          "count": 3,
-          "uniques": 1
-        }
-      ],
-      "launchesCount": 0,
-      "launches": []
-    },
-    {
       "id": 1306769567,
       "name": "Watchtower",
       "full_name": "shlokkokk/Watchtower",
@@ -221,7 +118,7 @@
       "forks_count": 0,
       "watchers_count": 1,
       "open_issues_count": 0,
-      "pushed_at": "2026-12-27T21:45:59Z",
+      "pushed_at": "2026-12-27T23:25:17Z",
       "updated_at": "2026-11-12T13:03:00Z",
       "created_at": "2026-07-20T15:49:54Z",
       "starVelocity24h": 0,
@@ -283,6 +180,109 @@
           "comments": 0
         }
       ]
+    },
+    {
+      "id": 1501959756,
+      "name": "ezer",
+      "full_name": "shlokkokk/ezer",
+      "html_url": "https://github.com/shlokkokk/ezer",
+      "description": null,
+      "language": "Kotlin",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "watchers_count": 0,
+      "open_issues_count": 0,
+      "pushed_at": "2026-12-27T22:08:00Z",
+      "updated_at": "2026-12-20T13:49:17Z",
+      "created_at": "2026-12-18T11:45:30Z",
+      "starVelocity24h": 0,
+      "forkToStarRatio": 0,
+      "daysInactive": 0,
+      "healthScore": 70,
+      "isTrending": false,
+      "isDead": false,
+      "isReadmeStale": false,
+      "milestoneProjection": {
+        "nextMilestone": 10,
+        "daysToMilestone": null,
+        "avgDailyStars": 0,
+        "formattedText": "Steady pace"
+      },
+      "recommendation": "Receiving traffic but no stars. Consider reviewing the repository description and Topics to improve conversion.",
+      "crossPlatform": {
+        "devtoViews": 0,
+        "devtoReactions": 0,
+        "devtoComments": 0,
+        "hnPoints": 0,
+        "hnComments": 0,
+        "redditPoints": 0,
+        "redditComments": 0
+      },
+      "trafficViews14d": 83,
+      "uniqueVisitors14d": 4,
+      "trafficClones14d": 6304,
+      "viewTrend": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "topReferrers": [
+        {
+          "referrer": "github.com",
+          "count": 9,
+          "uniques": 3
+        },
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "popularPaths": [
+        {
+          "path": "/shlokkokk/ezer",
+          "title": "Overview",
+          "count": 24,
+          "uniques": 4
+        },
+        {
+          "path": "/shlokkokk/ezer/graphs/contributors",
+          "title": "/graphs/contributors",
+          "count": 12,
+          "uniques": 2
+        },
+        {
+          "path": "/shlokkokk/ezer/pulls",
+          "title": "/pulls",
+          "count": 7,
+          "uniques": 2
+        },
+        {
+          "path": "/shlokkokk/ezer/releases",
+          "title": "/releases",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "path": "/shlokkokk/ezer/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
+          "title": "/pull/1/changes/a26e486942cb12f132b7af81631b1d2695b4cfde..1a90df2b7c872af89264146e6327bf14fffdc296",
+          "count": 3,
+          "uniques": 1
+        }
+      ],
+      "launchesCount": 0,
+      "launches": []
     },
     {
       "id": 1097707027,
@@ -1539,7 +1539,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
@@ -1604,7 +1604,7 @@
       "uniqueVisitors14d": 1,
       "trafficClones14d": 6,
       "viewTrend": [
-        1,
+        0,
         0,
         0,
         0,
@@ -2107,11 +2107,11 @@
       "uniqueVisitors14d": 2,
       "trafficClones14d": 8,
       "viewTrend": [
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -2486,11 +2486,11 @@
       "uniqueVisitors14d": 1,
       "trafficClones14d": 15,
       "viewTrend": [
+        3,
+        3,
+        3,
+        3,
         0,
-        3,
-        3,
-        3,
-        3,
         0,
         0,
         0,
@@ -2572,7 +2572,7 @@
       "uniqueVisitors14d": 1,
       "trafficClones14d": 3,
       "viewTrend": [
-        1,
+        0,
         0,
         0,
         0,
@@ -2770,11 +2770,11 @@
       "uniqueVisitors14d": 1,
       "trafficClones14d": 8,
       "viewTrend": [
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
         0,
         0,
         0,
